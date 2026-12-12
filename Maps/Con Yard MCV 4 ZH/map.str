@@ -1,0 +1,17 @@
+Mapname
+"Con Yard and MCV for Zero Hour\n
+by beng"
+End
+
+Brief1
+"Drive your MCV to a suitable location and use the\n
+transform button to deploy it into a construction yard."
+End
+
+CONTROLBAR:MCVTransform
+"T&ransform"
+End
+
+CONTROLBAR:ToolTipMCVTransform
+"Transform into Construction Yard or MCV"
+End

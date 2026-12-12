@@ -1,0 +1,61 @@
+Command & Conquer Generals: Zero Hour Map
+
+================================================================
+Title                   : Snow Triangle
+Version                 : 1.0
+Release Date            : 10th February 2005
+Filename                : Snow Triangle.map
+Author                  : the G.o.a.T
+Email Address           : the_GOAT@advalvas.be
+Website                 : http://www.digital-architect.org/
+Download From:          : http://www.CnCHQ.de - Command and Conquer Headquarters
+                           
+Description             : This is a 3 player map set in a snowy environment on a very cold bright night. Mountains form natural borders but there are a lot of mountain passes. Some of these also contain oil derricks. The middle of the triangle also contains other tech-buildings.
+Deutsch                 : Eine wirklich wunderschöne 3 Player Wintermap, die Karte enthält viele Berge, Wasser und natürlich auch Details wie Häuser zum befestigen. Jeder Spieler hat genügend Nachschublager und Oiltürme, außerdem schmücken Schneeflocken die Map aus und lassen somit
+                          eine Winterliche Atmosphäre aufkommen. Diese Map hat mal wieder die Auszeichnung TOP MAPPER verdient!
+
+Have fun :)
+================================================================
+--- Play Information ---
+Game                    : Command & Conquer Generals: Zero Hour
+                                 
+Level Name              : Snow Triangle (Snow Triangle.map)
+
+Game Type               : Skirmish
+Single Player           : Yes... (skirmish players supported)
+Multiplayer             : Yes... (it should work)
+Known bugs              : None known
+
+--- Construction ---
+Editor(s) used          : Worldbuilder
+Base                    : Scratch
+
+Requirements
+------------
+None.
+
+Special Thanks
+--------------
+DaLion for testing a beta version of this map.
+
+
+Installation
+------------
+To use the map, look in your "My Documents" for a folder named "Command and Conquer Generals Zero Hour data/Maps". If this directory doesn't exist (means you never played a skirmish game), play a skirmish map for a few minutes and comeback. The folder will be automatically created by the game. Extract the COMPLETE Map FOLDER (not just the individual files) included in the map zip file in the "/Command and Conquer Generals Zero Hour data/Maps" folder. Fire up the game and you should be good to go. Look for the map in the Unofficial Maps section.
+
+
+Copyright / Permissions
+-----------------------
+This level is copyrighted by 'the G.o.a.T' 2005-2006.
+Authors may NOT use this level as a base to build additional levels, unless they have my permission.
+
+You are NOT allowed to commercially exploit this level, i.e. put it on a CD
+or any other electronic medium that is sold for money without my explicit
+permission!
+
+You MAY distribute this level through any electronic network (internet,
+FIDO, local BBS etc.), provided you include this file and leave the archive
+intact.
+
+----------------------
+All trademarks and trade names are properties of their respective owners.
